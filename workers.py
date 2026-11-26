@@ -4,6 +4,8 @@ working_days = int(input("Enter the number of days:"))
 
 Total_wages = daily_wages * working_days
 
+Total_wages = Total_wages + 200
+
 print("-----Workers Payments----")
 print("Employee name", employee_name)
 print("Daily wages", daily_wages)
